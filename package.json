@@ -1,0 +1,31 @@
+{
+    "name": "local-ai-agent",
+    "displayName": "Local AI Agent",
+    "description": "A VSCode extension that chats with your AI agent.",
+    "version": "0.0.1",
+    "engines": {
+      "vscode": "^1.85.0"
+    },
+    "activationEvents": [
+      "onCommand:local-ai-agent.runAgent"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+      "commands": [
+        {
+          "command": "local-ai-agent.runAgent",
+          "title": "Run Local AI Agent"
+        }
+      ]
+    },
+    "scripts": {
+      "compile": "tsc -p ./"
+    },
+    "devDependencies": {
+      "@types/node": "^20.11.0",
+      "@types/vscode": "^1.85.0",
+      "typescript": "^5.2.2",
+      "vscode": "^1.1.41"
+    }
+  }
+  
